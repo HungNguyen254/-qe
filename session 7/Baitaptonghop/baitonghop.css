@@ -1,0 +1,17 @@
+*{
+    margin:0;
+    padding:0;
+
+}
+.about{
+    background:linear-gradient(rgb(8,32,68),rgb(20,88,179));
+    height: 500px;
+}
+.about .slogan{
+    margin:50px 150px;
+    border: 1px solid white;
+    padding:10px;
+    border-radius:15px;
+    background-color: rgb(8,32,68);
+    color:white;
+}
